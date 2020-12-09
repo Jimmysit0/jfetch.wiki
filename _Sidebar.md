@@ -4,3 +4,5 @@
     - [Installation](https://github.com/Jimmysit0/jfetch/wiki/Installation)
 - **Options**
     - [Customization](https://github.com/Jimmysit0/jfetch/wiki/customization)
+- **Extras**
+    - [Thanks](https://github.com/Jimmysit0/jfetch/wiki/Thanks)
