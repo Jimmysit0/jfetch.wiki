@@ -12,7 +12,7 @@ sudo make install
 
 ```
 > git clone https://aur.archlinux.org/packages/jfetch-git/
-> cd onefetch
+> cd jfetch
 > makepkg -si
 ```
 
