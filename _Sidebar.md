@@ -1,0 +1,3 @@
+- **[Home](https://github.com/Jimmysit0/jfetch/wiki**
+- **General**
+    - [Installation](https://github.com/Jimmysit0/jfetch/wiki/Installation)
