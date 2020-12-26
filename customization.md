@@ -16,4 +16,5 @@ palette = ${palette}
 display protocol = ${displayprot}
 resolution = ${resolution}
 model = ${model}
+gtk = ${gtk}
 ```
