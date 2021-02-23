@@ -11,9 +11,9 @@ sudo make install
 #### Arch (AUR)
 
 ```
-> git clone https://aur.archlinux.org/packages/jfetch-git/
-> cd jfetch
-> makepkg -si
+git clone https://aur.archlinux.org/packages/jfetch-git/
+cd jfetch
+makepkg -si
 ```
 
 If you're using an AUR helper you can install directly from that, for example (in the case of [yay](https://github.com/Jguer/yay)), run
